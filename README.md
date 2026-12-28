@@ -1,4 +1,4 @@
-I write software for industry and engineering, and live in Australia. Most of my career has been C# and .NET. I now work full time at NEX Building Group, where I also work with C++ and Archicad. That code is private, so this page shows the rest.
+I live in Australia and work full time at NEX Building Group. That code is private, so this page shows the rest.
 
 **Now**
 
@@ -8,6 +8,6 @@ I write software for industry and engineering, and live in Australia. Most of my
 **Earlier**
 
 - [Going Unmanaged](https://mkhomutov.github.io/going-unmanaged/): a C++ handbook for C# developers, with exercises. Archived.
-- Open-source .NET libraries of [WildGums](https://github.com/WildGums), and [Catel](https://github.com/Catel/Catel), from 2014 to 2025.
+- Open-source .NET tools and libraries of [WildGums](https://github.com/WildGums), and [Catel](https://github.com/Catel/Catel), from 2014 to 2025. Five of the WildGums projects are pinned below.
 
 More at [mkhomutov.github.io](https://mkhomutov.github.io/)
