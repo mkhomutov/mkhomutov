@@ -1,4 +1,4 @@
-I write software for industry and engineering, and live in Australia. I work full time at NEX Building Group, mostly with Archicad. That code is private, so this page shows the rest.
+I write software for industry and engineering, and live in Australia. Most of my career has been C# and .NET. I now work full time at NEX Building Group, where I also work with C++ and Archicad. That code is private, so this page shows the rest.
 
 **Now**
 
